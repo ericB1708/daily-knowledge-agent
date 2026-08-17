@@ -1,0 +1,104 @@
+{
+  "Wissenschaft Allgemein": [
+    "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406",
+    "https://www.eurekalert.org/rss/science_news.xml",
+    "https://theconversation.com/de/articles.atom"
+  ],
+  "IT und Künstliche Intelligenz": [
+    "https://www.heise.de/rss/heise-atom.xml",
+    "https://feeds.arstechnica.com/arstechnica/index",
+    "http://export.arxiv.org/rss/cs",
+    "https://rss.golem.de/rss.php?feed=RSS2.0"
+  ],
+  "Computer & Internet": [
+    "https://www.computerbase.de/rss/news.xml",
+    "https://www.giga.de/rss/giga.rss",
+    "https://feeds.feedburner.com/TrendsDerZukunft",
+    "https://www.linux-magazin.de/rss/feed/news"
+  ],
+  "Weltraum und Physik": [
+    "https://phys.org/rss-feed/space-news/",
+    "http://export.arxiv.org/rss/physics"
+  ],
+  "Chemie, Physik und Mathematik": [
+    "https://www.weltderphysik.de/rss/news.xml",
+    "https://www.chemie.de/news/rss/",
+    "https://www.quantamagazine.org/mathematics/feed/",
+    "https://scienceblogs.de/mathlog/feed/"
+  ],
+  "Biologie und Medizin": [
+    "https://journals.plos.org/plosone/feed/atom",
+    "https://connect.biorxiv.org/biorxiv/xml"
+  ],
+  "Psychologie und Neurowissenschaften": [
+    "https://neurosciencenews.com/feed/",
+    "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/1047514"
+  ],
+  "Geschichte, Archäologie und Urzeit": [
+    "https://www.heritagedaily.com/feed",
+    "https://phys.org/rss-feed/earth-news/paleontology/"
+  ],
+  "Wissen": [
+    "https://www.spiegel.de/wissenschaft/mensch/index.rss",
+    "https://feeds.feedburner.com/Geschichtspuls"
+  ],
+  "Geopolitik, Gesellschaft und Weltgeschehen": [
+    "https://www.tagesschau.de/ausland/index~rss2.xml",
+    "https://newsfeed.zeit.de/gesellschaft/index",
+    "https://www.nationalgeographic.de/rss"
+  ],
+  "Finanzen und Wirtschaft": [
+    "https://www.tagesschau.de/wirtschaft/index~rss2.xml",
+    "https://search.cnbc.com/rs/search/combinedcms/view.xml?profile=120000000&id=10000664",
+    "https://www.spiegel.de/wirtschaft/unternehmen/index.rss",
+    "https://www.handelsblatt.com/contentexport/feed/finanzen",
+    "https://www.deutsche-startups.de/feed/"
+  ],
+  "Unternehmen und Management": [
+    "https://www.handelsblatt.com/contentexport/feed/unternehmen",
+    "https://www.business-wissen.de/feed/"
+  ],
+  "Börse": [
+    "https://www.deraktionaer.de/aktionaer-news.rss",
+    "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen"
+  ],
+  "Finanzen": [
+    "https://www.dasinvestment.com/api/",
+    "https://www.welt.de/feeds/section/finanzen.rss"
+  ],
+  "Bank & Währung": [
+    "https://crypto-tracing.com/feed/",
+    "https://de.beincrypto.com/feed/"
+  ],
+  "Steuern und Finanzpolitik": [
+    "https://www.haufe.de/steuern/feed.rss",
+    "https://www.n-tv.de/ratgeber/steuern/rss"
+  ],
+  "Verbraucherschutz und Kredite": [
+    "https://www.verbraucherzentrale.de/rss",
+    "https://www.finanztip.de/blog/feed/"
+  ],
+  "Cybersecurity und Hacking": [
+    "https://www.bleepingcomputer.com/feed/",
+    "https://krebsonsecurity.com/feed/"
+  ],
+  "Recht & Beistand": [
+    "https://www.rechtverstaendlich.info/feed/",
+    "https://www.netzwelt.de/feed/special/29905/RSS2.0.xml",
+    "https://www.juraforum.de/rss/nachrichten-mietrecht.xml"
+  ],
+  "Mieten, Kaufen & Verkaufen": [
+    "https://immoprentice.de/feed/",
+    "https://www.mietwohnungen-vermietung.com/immobilien-rss-feed/index.php"
+  ],
+  "Gesundheitswesen und Medizin-News": [
+    "https://www.aerzteblatt.de/rss/news",
+    "https://www.digitales-gesundheitswesen.de/feed/"
+  ],
+  "Umwelt & Natur": [
+    "https://www.geo.de/feed/rss/geo/"
+  ],
+  "Religion, Ethik & Glaube": [
+    "https://www.remid.de/blog/feed/"
+  ]
+}

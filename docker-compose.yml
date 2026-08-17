@@ -1,0 +1,11 @@
+services:
+  daily-knowledge-bot:
+    build: .
+    container_name: knowledge_agent
+    restart: always
+    environment:
+      - TZ=Europe/Berlin
+    volumes:
+      - .:/app
+    env_file:
+      - .env

@@ -1,0 +1,18 @@
+# ========================
+# Python Standard Ignores
+# ========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ========================
+# Environments & Secrets
+# ========================
+
+.venv/
+venv/
+env/
+
+
+.env
