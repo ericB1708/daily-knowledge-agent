@@ -22,6 +22,8 @@ from geminiApiCreateText import (
     write_and_summary_text_from_rss_feed,
 )
 
+from createAudio import clean_text_for_tts, create_tts_audio_from_clean_text
+
 load_dotenv()
 API_KEY = os.getenv("API_KEY")
 client = genai.Client(api_key=API_KEY)
@@ -67,3 +69,13 @@ def get_rss_text():
     )
     # print(gemini_return)
     return gemini_return
+
+
+def get_tts(text):
+    cleanText = clean_text_for_tts(text)
+    audioName = create_tts_audio_from_clean_text(cleanText, "de")
+    return audioName
+
+
+def delete_tts(audioFile):
+    os.remove(audioFile)

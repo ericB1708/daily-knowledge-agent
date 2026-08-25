@@ -10,13 +10,20 @@ import datetime
 import os
 import pytz
 from dotenv import load_dotenv
-from agentCore import get_rss_text, get_gemini_text, get_text
+from agentCore import get_rss_text, get_gemini_text, get_text, delete_tts, get_tts
 
 load_dotenv()
 
 TOKEN = os.getenv("TOKEN")
 CHAT_ID = os.getenv("CHAT_ID")
 MAX_LENGTH = 4000
+
+
+async def send_audio(text, context: ContextTypes.DEFAULT_TYPE):
+    audioName = get_tts(text)
+    with open(audioName, "rb") as voice_message:
+        await context.bot.send_voice(chat_id=CHAT_ID, voice=voice_message)
+    delete_tts(audioName)
 
 
 async def start_text(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -44,6 +51,7 @@ async def handle_button_press(update: Update, context: ContextTypes.DEFAULT_TYPE
         for i in range(0, len(text), MAX_LENGTH):
             await update.message.reply_text(text[i : i + MAX_LENGTH])
         # await update.message.reply_text(text)
+        await send_audio(text, context)
         print("finished")
 
     elif text_from_user == "🤖 Neuer Gemini Artikel":
@@ -53,6 +61,7 @@ async def handle_button_press(update: Update, context: ContextTypes.DEFAULT_TYPE
         for i in range(0, len(final_text), MAX_LENGTH):
             await update.message.reply_text(final_text[i : i + MAX_LENGTH])
         # await update.message.reply_text(text)
+        await send_audio(final_text, context)
         print("finished")
 
     elif text_from_user == "🎲 Neuer Random Artikel":
@@ -61,6 +70,7 @@ async def handle_button_press(update: Update, context: ContextTypes.DEFAULT_TYPE
         for i in range(0, len(text), MAX_LENGTH):
             await update.message.reply_text(text[i : i + MAX_LENGTH])
         # await update.message.reply_text(text)
+        await send_audio(text)
         print("finished")
 
     else:
@@ -74,6 +84,7 @@ async def send_other_text(update: Update, context: ContextTypes.DEFAULT_TYPE):
     for i in range(0, len(text), MAX_LENGTH):
         await update.message.reply_text(text[i : i + MAX_LENGTH])
     # await update.message.reply_text(text)
+    await send_audio(text, context)
     print("finished")
 
 
@@ -85,6 +96,7 @@ async def send_random_gemini_text(update: Update, context: ContextTypes.DEFAULT_
     for i in range(0, len(final_text), MAX_LENGTH):
         await update.message.reply_text(final_text[i : i + MAX_LENGTH])
     # await update.message.reply_text(text)
+    await send_audio(final_text, context)
     print("finished")
 
 
@@ -95,6 +107,7 @@ async def send_random_rss_text(update: Update, context: ContextTypes.DEFAULT_TYP
     for i in range(0, len(text), MAX_LENGTH):
         await update.message.reply_text(text[i : i + MAX_LENGTH])
     # await update.message.reply_text(text)
+    await send_audio(text, context)
     print("finished")
 
 
@@ -105,6 +118,7 @@ async def send_daily_morning_text(context: ContextTypes.DEFAULT_TYPE):
     for i in range(0, len(text), MAX_LENGTH):
         chunk = text[i : i + MAX_LENGTH]
         await context.bot.send_message(chat_id=CHAT_ID, text=chunk)
+    await send_audio(text, context)
     print("finished")
 
 
